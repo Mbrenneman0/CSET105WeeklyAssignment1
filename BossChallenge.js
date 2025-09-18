@@ -1,11 +1,6 @@
 /*
 CSET 105 Weekly Assignment 1
 Author: Michael Brenneman
-
-~~~~ TODO: ~~~~~
-
-implement level 3
-
 */
 
 /////////////////////////
